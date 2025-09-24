@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng ký tài khoản - Jobs IT</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+   <style>
+    * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f1f4f8;
+    color: #333;
+}
+
+.auth-container {
+    display: flex;
+    min-height: 50vh;
+    overflow: hidden;
+}
+
+.auth-form-section {
+    flex: 1;
+    padding: 50px 40px;
+    max-width: 620px;
+    margin: auto;
+    background: #fff;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.05);
+    border-radius: 10px;
+}
+
+.auth-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.auth-header h2 {
+    font-size: 26px;
+    color: #2c3e50;
+    margin-bottom: 10px;
+}
+
+.auth-header p {
+    font-size: 15px;
+    color: #7f8c8d;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 500;
+    color: #34495e;
+}
+
+.input-group {
+    display: flex;
+    align-items: center;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background: #fff;
+    overflow: hidden;
+    transition: border-color 0.3s;
+}
+
+.input-group:focus-within {
+    border-color: #3498db;
+}
+
+.input-group-prepend {
+    padding: 0 14px;
+    color: #7f8c8d;
+}
+
+.form-control {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    font-size: 15px;
+    outline: none;
+}
+
+.toggle-password {
+    background: none;
+    border: none;
+    padding: 0 12px;
+    cursor: pointer;
+    color: #7f8c8d;
+}
+
+.password-rules {
+    font-size: 13px;
+    color: #7f8c8d;
+    margin-top: 6px;
+}
+
+.password-rules li {
+    margin-left: 18px;
+    margin-bottom: 4px;
+    list-style-type: disc;
+}
+
+.checkbox-group {
+    display: flex;
+    align-items: flex-start;
+    font-size: 14px;
+    margin-top: 10px;
+    margin-bottom: 18px;
+}
+
+.checkbox-group input {
+    margin-right: 10px;
+    margin-top: 2px;
+}
+
+.terms-text a {
+    color: #3498db;
+    text-decoration: none;
+}
+
+.btn-submit {
+    width: 100%;
+    padding: 14px;
+    background-color: #3498db;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.btn-submit:hover {
+    background-color: #2980b9;
+}
+
+.divider {
+    text-align: center;
+    margin: 25px 0;
+    color: #7f8c8d;
+    position: relative;
+}
+
+.divider:before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background-color: #ccc;
+    z-index: -1;
+}
+
+.divider span {
+    background: #fff;
+    padding: 0 12px;
+    position: relative;
+    z-index: 1;
+}
+
+.social-login {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.social-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px;
+    border-radius: 6px;
+    font-weight: 500;
+    text-decoration: none;
+    transition: background-color 0.2s;
+    font-size: 14px;
+}
+
+.social-btn i {
+    margin-right: 10px;
+    font-size: 18px;
+}
+
+.btn-google {
+    background: #fff;
+    color: #333;
+    border: 1px solid #ddd;
+}
+
+.btn-google:hover {
+    background: #f0f0f0;
+}
+
+.btn-facebook {
+    background-color: #3b5998;
+    color: white;
+}
+
+.btn-facebook:hover {
+    background-color: #344e86;
+}
+
+.btn-linkedin {
+    background-color: #0077b5;
+    color: white;
+}
+
+.btn-linkedin:hover {
+    background-color: #00669b;
+}
+
+.auth-footer {
+    text-align: center;
+    font-size: 14px;
+    margin-top: 20px;
+    color: #7f8c8d;
+}
+
+.auth-footer a {
+    color: #3498db;
+    text-decoration: none;
+}
+
+.support-info {
+    text-align: center;
+    font-size: 13px;
+    margin-top: 25px;
+    color: #7f8c8d;
+}
+
+.hotline {
+    color: #e74c3c;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.hero-section {
+    flex: 1;
+    background: linear-gradient(135deg, #3498db, #2c3e50);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+    text-align: center;
+}
+
+.hero-logo {
+    width: 150px;
+    margin-bottom: 25px;
+}
+
+.hero-title {
+    font-size: 30px;
+    margin-bottom: 20px;
+    line-height: 1.3;
+}
+
+.hero-description {
+    font-size: 17px;
+    opacity: 0.9;
+}
+
+.copyright {
+    margin-top: 40px;
+    font-size: 13px;
+    opacity: 0.7;
+}
+
+@media (max-width: 768px) {
+    .auth-container {
+        flex-direction: column;
+    }
+
+    .hero-section {
+        display: none;
+    }
+
+    .auth-form-section {
+        padding: 30px 20px;
+    }
+}
+
+.account-type-selector {
+    display: flex;
+    gap: 15px;
+    margin-top: 10px;
+    flex-wrap: wrap;
+}
+
+.account-type-option {
+    flex: 1;
+}
+
+.account-type-option input {
+    display: none;
+}
+
+.account-type-option label {
+    display: block;
+    padding: 16px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-align: center;
+    background: #f9f9f9;
+    height: 100%;
+}
+
+.account-type-option input:checked+label {
+    border-color: #3498db;
+    background-color: #ecf6fd;
+    box-shadow: 0 0 0 1px #3498db;
+}
+
+.account-type-option i {
+    font-size: 22px;
+    margin-bottom: 8px;
+    color: #3498db;
+}
+
+.account-type-option span {
+    font-weight: 600;
+    display: block;
+    margin-bottom: 4px;
+}
+
+.account-type-option p {
+    font-size: 13px;
+    color: #7f8c8d;
+}
+
+@media (max-width: 576px) {
+    .account-type-selector {
+        flex-direction: column;
+    }
+}
+
+
+   </style>
+</head>
+
+<body>
+    <div class="auth-container">
+        <div class="auth-form-section">
+            <div class="auth-header">
+                <h2>Chào mừng bạn đến với Jobs IT</h2>
+                <p>Cùng xây dựng một hồ sơ nổi bật và nhận được các cơ hội sự nghiệp lý tưởng</p>
+            </div>
+
+            <form id="form-register">
+                <input type="hidden" name="referer" value="">
+                <input type="hidden" name="ta_source" value="FormSubmitInSignUpPage">
+
+                <div class="form-group">
+                    <label for="fullname">Họ và tên</label>
+                    <div class="input-group">
+                        <div class="input-group-prepend">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <input type="text" id="fullname" name="fullname" class="form-control" placeholder="Nhập họ tên">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <div class="input-group">
+                        <div class="input-group-prepend">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <input type="email" id="email" name="email" class="form-control" placeholder="Nhập email">
+                    </div>
+                </div>
+        
+                <div class="form-group">
+                    <label for="password">Mật khẩu</label>
+                    <div class="input-group">
+                        <div class="input-group-prepend">
+                            <i class="fas fa-lock"></i>
+                        </div>
+                        <input type="password" id="password" name="password" class="form-control"
+                            placeholder="Nhập mật khẩu">
+                        <button type="button" class="toggle-password">
+                            <i class="fas fa-eye"></i>
+                        </button>
+                    </div>
+                    <ul class="password-rules">
+                        <li>Mật khẩu từ 6 đến 25 ký tự</li>
+                        <li>Bao gồm chữ hoa, chữ thường và ký tự số</li>
+                    </ul>
+                </div>
+
+                <div class="form-group">
+                    <label for="password_confirmation">Xác nhận mật khẩu</label>
+                    <div class="input-group">
+                        <div class="input-group-prepend">
+                            <i class="fas fa-lock"></i>
+                        </div>
+                        <input type="password" id="password_confirmation" name="password_confirmation"
+                            class="form-control" placeholder="Nhập lại mật khẩu">
+                        <button type="button" class="toggle-password">
+                            <i class="fas fa-eye"></i>
+                        </button>
+                    </div>
+                </div>
+                <!-- Thêm ngay sau phần email hoặc trước phần mật khẩu -->
+                <div class="form-group">
+                    <label>Bạn là</label>
+                    <div class="account-type-selector">
+                        <div class="account-type-option">
+                            <input type="radio" id="account-type-student" name="account_type" value="sinh_vien" checked>
+                            <label for="account-type-student">
+                                <i class="fas fa-user-graduate"></i>
+                                <span>Sinh viên</span>
+                                <p>Tìm kiếm cơ hội thực tập và việc làm</p>
+                            </label>
+                        </div>
+                        <div class="account-type-option">
+                            <input type="radio" id="account-type-employer" name="account_type" value="nha_tuyen_dung">
+                            <label for="account-type-employer">
+                                <i class="fas fa-briefcase"></i>
+                                <span>Nhà tuyển dụng</span>
+                                <p>Đăng tin tuyển dụng và tìm ứng viên</p>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="checkbox-group">
+                    <input type="checkbox" id="agreement" name="agreement">
+                    <label for="agreement" class="terms-text">
+                        Tôi đã đọc và đồng ý với <a href="#" target="_blank">Điều khoản dịch vụ</a> và <a href="#"
+                            target="_blank">Chính sách bảo mật</a>
+                    </label>
+                </div>
+
+                <button type="submit" class="btn-submit">Đăng ký</button>
+
+                <div class="divider">
+                    <span>Hoặc đăng nhập bằng</span>
+                </div>
+
+                <div class="social-login">
+                    <a href="#" class="social-btn btn-google">
+                        <i class="fab fa-google"></i>
+                        <span>Google</span>
+                    </a>
+                    <a href="#" class="social-btn btn-facebook">
+                        <i class="fab fa-facebook-f"></i>
+                        <span>Facebook</span>
+                    </a>
+                    <a href="#" class="social-btn btn-linkedin">
+                        <i class="fab fa-linkedin-in"></i>
+                        <span>LinkedIn</span>
+                    </a>
+                </div>
+
+                <div class="auth-footer">
+                    <span>Bạn đã có tài khoản? <a href="#">Đăng nhập ngay</a></span>
+                </div>
+
+                <div class="support-info">
+                    <p class="fw-bold">Bạn gặp khó khăn khi tạo tài khoản?</p>
+                    <p>Vui lòng gọi tới số <a href="tel:02466805588" class="hotline">(024) 6680 5588</a> (giờ hành
+                        chính).</p>
+                </div>
+            </form>
+        </div>
+
+        <div class="hero-section">
+            
+            <h1 class="hero-title">Tiếp lợi thế<br>Nối thành công</h1>
+            <p class="hero-description">Hệ sinh thái nhân sự tiên phong ứng dụng công nghệ tại Việt Nam</p>
+            <p class="copyright">© 2023 CareerConnect. All Rights Reserved.</p>
+        </div>
+    </div>
+
+    <script>
+        // Toggle password visibility
+        document.querySelectorAll('.toggle-password').forEach(button => {
+            button.addEventListener('click', function () {
+                const input = this.parentNode.querySelector('input');
+                const icon = this.querySelector('i');
+
+                if (input.type === 'password') {
+                    input.type = 'text';
+                    icon.classList.replace('fa-eye', 'fa-eye-slash');
+                } else {
+                    input.type = 'password';
+                    icon.classList.replace('fa-eye-slash', 'fa-eye');
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>
